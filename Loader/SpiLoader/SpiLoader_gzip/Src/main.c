@@ -48,7 +48,9 @@
 #define LOAD_IMAGE			0
 #define CHECK_HEADER_ONLY 	1
 
-#ifdef _N32905_
+#ifdef _N32906_
+#define IMAGE_BUFFER        0x1000000
+#elif defined _N32905_
 #define IMAGE_BUFFER        0xA00000
 #elif defined _N32903_
 #define IMAGE_BUFFER        0x500000
