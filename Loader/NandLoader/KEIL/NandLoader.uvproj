@@ -7,7 +7,7 @@
 
   <Targets>
     <Target>
-      <TargetName>N32906_NANDLoader_192MHz</TargetName>
+      <TargetName>N32906_192MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -460,7 +460,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32905_NANDLoader_192MHz</TargetName>
+      <TargetName>N32905_192MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -913,7 +913,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32903_NANDLoader_192MHz</TargetName>
+      <TargetName>N32903_192MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -1366,7 +1366,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32901_NANDLoader_192MHz</TargetName>
+      <TargetName>N32901_192MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -1819,7 +1819,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32906_NANDLoader_192MHz_no_RTC</TargetName>
+      <TargetName>N32906_192MHz_no_RTC</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -2272,7 +2272,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32905_NANDLoader_192MHz_no_RTC</TargetName>
+      <TargetName>N32905_192MHz_no_RTC</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -2725,7 +2725,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32903_NANDLoader_192MHz_no_RTC</TargetName>
+      <TargetName>N32903_192MHz_no_RTC</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -3178,7 +3178,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32901_NANDLoader_192MHz_no_RTC</TargetName>
+      <TargetName>N32901_192MHz_no_RTC</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -3631,7 +3631,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32906_NANDLoader_120MHz</TargetName>
+      <TargetName>N32906_120MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -4084,7 +4084,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32905_NANDLoader_120MHz</TargetName>
+      <TargetName>N32905_120MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -4537,7 +4537,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32903_NANDLoader_120MHz</TargetName>
+      <TargetName>N32903_120MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -4990,7 +4990,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32901_NANDLoader_120MHz</TargetName>
+      <TargetName>N32901_120MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -5443,7 +5443,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32906_NANDLoader_96MHz</TargetName>
+      <TargetName>N32906_96MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -5896,7 +5896,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32905_NANDLoader_96MHz</TargetName>
+      <TargetName>N32905_96MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -6349,7 +6349,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32903_NANDLoader_96MHz</TargetName>
+      <TargetName>N32903_96MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>
@@ -6802,7 +6802,7 @@
       </Groups>
     </Target>
     <Target>
-      <TargetName>N32901_NANDLoader_96MHz</TargetName>
+      <TargetName>N32901_96MHz</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <TargetOption>

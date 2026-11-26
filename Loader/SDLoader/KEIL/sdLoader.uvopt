@@ -21,7 +21,7 @@
   </DaveTm>
 
   <Target>
-    <TargetName>N32906_SDLoader_192MHz</TargetName>
+    <TargetName>N32906_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -148,7 +148,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32905_SDLoader_192MHz</TargetName>
+    <TargetName>N32905_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -275,7 +275,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32903_SDLoader_192MHz</TargetName>
+    <TargetName>N32903_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -402,7 +402,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32901_SDLoader_192MHz</TargetName>
+    <TargetName>N32901_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -529,7 +529,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32906_SDLoader_192MHz_no_RTC</TargetName>
+    <TargetName>N32906_192MHz_no_RTC</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -656,7 +656,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32905_SDLoader_192MHz_no_RTC</TargetName>
+    <TargetName>N32905_192MHz_no_RTC</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -783,7 +783,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32903_SDLoader_192MHz_no_RTC</TargetName>
+    <TargetName>N32903_192MHz_no_RTC</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -910,7 +910,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32901_SDLoader_192MHz_no_RTC</TargetName>
+    <TargetName>N32901_192MHz_no_RTC</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -1037,7 +1037,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32906_SDLoader_S605-32_192MHz</TargetName>
+    <TargetName>N32906_S605-32_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -1164,7 +1164,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32905_SDLoader_S605-32_192MHz</TargetName>
+    <TargetName>N32905_S605-32_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -1291,7 +1291,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32903_SDLoader_S605-32_192MHz</TargetName>
+    <TargetName>N32903_S605-32_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
@@ -1418,7 +1418,7 @@
   </Target>
 
   <Target>
-    <TargetName>N32901_SDLoader_S605-32_192MHz</TargetName>
+    <TargetName>N32901_S605-32_192MHz</TargetName>
     <ToolsetNumber>0x4</ToolsetNumber>
     <ToolsetName>ARM-ADS</ToolsetName>
     <TargetOption>
